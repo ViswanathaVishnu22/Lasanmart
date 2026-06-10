@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#2563EB" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="LaSan Mart — Book. Track. Grow." />
+    <title>LaSan Mart</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Invisible reCAPTCHA host. Firebase Phone Auth attaches its widget here.
+         Kept off-screen instead of `display: none` because reCAPTCHA refuses to
+         initialise inside a hidden subtree. -->
+    <!-- reCAPTCHA host for Firebase Phone Auth (must not use display:none or visibility:hidden) -->
+    <div id="recaptcha-container" style="position: fixed; bottom: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; overflow: hidden;"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

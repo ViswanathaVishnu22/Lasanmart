@@ -1,0 +1,47 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+
+    function isUnder5MB() {
+      return request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Profile Images
+    match /profile_images/{userId}/{fileName} {
+      // Allow read if authenticated
+      allow read: if isAuthenticated();
+
+      // Allow upload only for owner, must be image, and under 5MB
+      allow write: if isOwner(userId) && isImage() && isUnder5MB();
+
+      // Allow delete only for owner
+      allow delete: if isOwner(userId);
+    }
+
+    // Service / ad images uploaded by providers
+    match /service_images/{providerId}/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isOwner(providerId) && isImage() && isUnder5MB();
+      allow delete: if isOwner(providerId);
+    }
+
+    // Deny all other operations by default
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

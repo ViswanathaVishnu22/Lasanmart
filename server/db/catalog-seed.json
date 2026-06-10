@@ -1,0 +1,3810 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Digital Marketing",
+      "icon": "🎯",
+      "color": "bg-purple-600",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Design & Branding",
+      "icon": "🎨",
+      "color": "bg-pink-600",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Photo & Video Production",
+      "icon": "🎥",
+      "color": "bg-blue-600",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Social Media Content",
+      "icon": "📱",
+      "color": "bg-green-600",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "Website & App Development",
+      "icon": "💻",
+      "color": "bg-indigo-600",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Advertising & Promotion",
+      "icon": "📢",
+      "color": "bg-red-600",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "Business Support Services",
+      "icon": "🏢",
+      "color": "bg-yellow-600",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "E-commerce Support",
+      "icon": "🛍️",
+      "color": "bg-orange-600",
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "name": "Local Business Services",
+      "icon": "🏪",
+      "color": "bg-teal-600",
+      "isActive": true
+    },
+    {
+      "id": 10,
+      "name": "Events & Promotions",
+      "icon": "🎤",
+      "color": "bg-purple-600",
+      "isActive": true
+    },
+    {
+      "id": 11,
+      "name": "Automation & Tools",
+      "icon": "🤖",
+      "color": "bg-cyan-600",
+      "isActive": true
+    },
+    {
+      "id": 12,
+      "name": "Analytics & Reporting",
+      "icon": "📊",
+      "color": "bg-emerald-600",
+      "isActive": true
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Social Media Management",
+      "categoryId": 1,
+      "description": "Transform your social media presence with our comprehensive management service. We create engaging content, manage your communities, and deliver measurable results. Our team of experts will help you grow your brand and reach your target audience effectively across Instagram, Facebook, LinkedIn, and Twitter.",
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "5 posts per week",
+            "2 platforms",
+            "Basic analytics",
+            "Email support",
+            "Content scheduling"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹12,999",
+          "features": [
+            "10 posts per week",
+            "3 platforms",
+            "Advanced analytics",
+            "Priority support",
+            "Monthly strategy call",
+            "Competitor analysis"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹18,999",
+          "features": [
+            "15 posts per week",
+            "All platforms",
+            "Complete analytics",
+            "24/7 support",
+            "Weekly strategy calls",
+            "Dedicated manager",
+            "Paid ads management"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Instagram Growth",
+      "categoryId": 1,
+      "description": "Grow your Instagram organically with proven strategies. Get real followers, increased engagement, story views, and profile visits through targeted content. We focus on authentic growth that converts followers into customers.",
+      "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "Daily content strategy",
+            "Hashtag research",
+            "Engagement optimization",
+            "Weekly analytics",
+            "Growth targeting"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Daily posting",
+            "Story creation",
+            "Reels strategy",
+            "DM management",
+            "Influencer outreach",
+            "Monthly reporting"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹12,999",
+          "features": [
+            "Complete IG management",
+            "Professional content creation",
+            "Advanced targeting",
+            "24/7 engagement",
+            "Brand partnerships",
+            "Dedicated account manager"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Facebook Ads",
+      "categoryId": 1,
+      "description": "Run high-converting Facebook and Instagram ad campaigns. Our experts handle ad creation, audience targeting, budget optimization, and detailed performance reports to maximize your ROI and reach your ideal customers.",
+      "image": "https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "Up to ₹20,000 ad spend",
+            "Ad creative design",
+            "Audience targeting",
+            "Weekly reports",
+            "Campaign optimization"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹12,999",
+          "features": [
+            "Up to ₹50,000 ad spend",
+            "Multiple ad sets",
+            "A/B testing",
+            "Retargeting campaigns",
+            "Bi-weekly strategy calls",
+            "Conversion tracking"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹18,999",
+          "features": [
+            "Unlimited ad spend",
+            "Full funnel campaigns",
+            "Advanced analytics",
+            "Dedicated account manager",
+            "24/7 support",
+            "Custom reporting dashboard"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Google Ads",
+      "categoryId": 1,
+      "description": "Drive targeted traffic with Google Search and Display ads. Our certified experts handle keyword research, ad copywriting, bid management, and conversion tracking to ensure maximum ROI for your business.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "Up to ₹25,000 ad spend",
+            "Search campaigns",
+            "Keyword research",
+            "Ad copywriting",
+            "Monthly reports"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "Up to ₹75,000 ad spend",
+            "Search + Display ads",
+            "Remarketing campaigns",
+            "Conversion tracking",
+            "Weekly optimization",
+            "Strategy sessions"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Unlimited ad spend",
+            "Full Google suite",
+            "Shopping campaigns",
+            "YouTube ads",
+            "Advanced analytics",
+            "Dedicated specialist"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "SEO Services",
+      "categoryId": 1,
+      "description": "Rank higher on Google with comprehensive on-page and off-page SEO. We provide technical optimization, quality backlinks, content strategy, and monthly ranking reports to boost your organic visibility.",
+      "image": "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "10 keywords",
+            "On-page optimization",
+            "Technical SEO audit",
+            "Monthly reports",
+            "Content recommendations"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "25 keywords",
+            "Link building",
+            "Content creation",
+            "Local SEO",
+            "Bi-weekly updates",
+            "Competitor analysis"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹22,999",
+          "features": [
+            "50+ keywords",
+            "Full SEO management",
+            "Advanced link building",
+            "Content marketing",
+            "Weekly calls",
+            "Guaranteed rankings"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Local SEO (Google Business Profile)",
+      "categoryId": 1,
+      "description": "Dominate local search results with our Google Business Profile optimization. We help your business appear in Google Maps, local searches, and the 3-pack. Perfect for businesses targeting local customers in their city or region.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "Profile setup & verification",
+            "Basic optimization",
+            "Photos upload",
+            "Business hours setup",
+            "Monthly updates",
+            "Review monitoring"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹6,999",
+          "features": [
+            "Complete optimization",
+            "Review management & responses",
+            "Weekly post scheduling",
+            "Local citations",
+            "Competitor analysis",
+            "Q&A management",
+            "Insights reporting"
+          ],
+          "popular": true
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "Content Marketing",
+      "categoryId": 1,
+      "description": "Create engaging, SEO-optimized content that attracts and converts your target audience. We write blog posts, articles, website copy, and marketing content that drives organic traffic and establishes your brand as an industry authority.",
+      "image": "https://images.unsplash.com/photo-1542435503-956c469947f6?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "4 blog posts/month",
+            "SEO optimization",
+            "Topic research",
+            "Basic editing",
+            "Keyword targeting",
+            "Meta descriptions"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999",
+          "features": [
+            "8 blog posts/month",
+            "Advanced SEO",
+            "Image sourcing",
+            "Social media posts",
+            "Content calendar",
+            "Competitor research",
+            "Internal linking"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "12 blog posts/month",
+            "Complete content strategy",
+            "Video scripts",
+            "Email content",
+            "Case studies",
+            "White papers",
+            "Lead magnets"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "Email Marketing",
+      "categoryId": 1,
+      "description": "Build and nurture your email list with targeted campaigns that convert. We handle email design, automation, segmentation, and analytics to maximize open rates, click-through rates, and sales from your email list.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "2 campaigns/month",
+            "Email design",
+            "List management",
+            "Basic analytics",
+            "Welcome sequence",
+            "Newsletter template"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "4 campaigns/month",
+            "Automation setup",
+            "Segmentation",
+            "A/B testing",
+            "Drip campaigns",
+            "List cleaning",
+            "Performance reports"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹12,999",
+          "features": [
+            "Unlimited campaigns",
+            "Advanced automation",
+            "Behavioral triggers",
+            "Dynamic content",
+            "Cart abandonment",
+            "Win-back sequences",
+            "Dedicated strategist"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 9,
+      "name": "WhatsApp Marketing",
+      "categoryId": 1,
+      "description": "Reach your customers directly through WhatsApp Business. Send broadcast messages, automated replies, product catalogs, and personalized messages to increase engagement and sales with 98% open rates.",
+      "image": "https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "Business account setup",
+            "Catalog creation",
+            "Broadcast messages",
+            "Basic automation",
+            "Quick replies",
+            "Away messages"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,999",
+          "features": [
+            "Advanced automation",
+            "Chatbot integration",
+            "Analytics dashboard",
+            "Campaign management",
+            "List segmentation",
+            "Template messages",
+            "Integration support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹11,999",
+          "features": [
+            "WhatsApp API",
+            "Full automation",
+            "AI chatbot",
+            "CRM integration",
+            "Order notifications",
+            "Payment links",
+            "Unlimited broadcasts",
+            "Priority support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 10,
+      "name": "Funnel Building",
+      "categoryId": 1,
+      "description": "Create high-converting sales funnels that guide prospects from awareness to purchase. We build complete funnels with landing pages, email sequences, upsells, downsells, and conversion optimization to maximize your revenue per visitor.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "3-page funnel",
+            "Email sequence",
+            "Basic design",
+            "Analytics setup",
+            "Lead magnet",
+            "Thank you page"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "5-page funnel",
+            "Advanced sequences",
+            "A/B testing",
+            "CRM integration",
+            "Order bumps",
+            "Upsell pages",
+            "Payment gateway"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Complete funnel suite",
+            "Multi-step sequences",
+            "Advanced automations",
+            "Split testing",
+            "Retargeting setup",
+            "Webinar funnel",
+            "Membership area",
+            "Ongoing optimization"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 11,
+      "name": "Logo Design",
+      "categoryId": 2,
+      "description": "Professional logo design service for your brand. Get unique, memorable logos that represent your business identity and stand out in the market. Our designers create modern, timeless logos that work across all platforms and media.",
+      "image": "https://images.unsplash.com/photo-1626785774625-0b1c2c4eab67?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "2 logo concepts",
+            "2 revisions",
+            "PNG & JPG formats",
+            "Source files",
+            "Transparent background",
+            "Social media sizing"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹4,499",
+          "features": [
+            "4 logo concepts",
+            "4 revisions",
+            "All file formats",
+            "Vector files (AI, EPS)",
+            "Favicon design",
+            "Business card mockup",
+            "Style guide"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹5,999",
+          "features": [
+            "5+ logo concepts",
+            "Unlimited revisions",
+            "Complete brand package",
+            "3D mockups",
+            "Brand guidelines book",
+            "Stationery design",
+            "Social media kit",
+            "6 months support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 12,
+      "name": "Brand Identity Kit",
+      "categoryId": 2,
+      "description": "Complete brand identity package including logo, color palette, typography, and brand guidelines for consistent branding. Establish a professional, cohesive brand presence across all touchpoints with our comprehensive brand identity solutions.",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Standard",
+          "price": "₹12,999",
+          "features": [
+            "Logo design",
+            "Color palette (5 colors)",
+            "Typography guide",
+            "Business card design",
+            "Letterhead design",
+            "Email signature",
+            "Basic brand guidelines"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Premium",
+          "price": "₹19,999",
+          "features": [
+            "Complete brand kit",
+            "Extended color palette",
+            "Font pairing",
+            "Social media templates",
+            "Brand guidelines book",
+            "Stationery suite",
+            "Presentation template",
+            "Brand voice guide",
+            "3 months support"
+          ],
+          "popular": true
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 13,
+      "name": "Poster Design",
+      "categoryId": 2,
+      "description": "Eye-catching poster designs for events, promotions, and marketing campaigns. Print-ready and digital formats that grab attention and communicate your message effectively. Perfect for events, product launches, and brand awareness.",
+      "image": "https://images.unsplash.com/photo-1561070791-36c11767b26a?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹999",
+          "features": [
+            "1 poster design",
+            "2 revisions",
+            "Print-ready PDF",
+            "Digital format (JPG/PNG)",
+            "Single size",
+            "Standard turnaround"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹2,999",
+          "features": [
+            "3 poster designs",
+            "Unlimited revisions",
+            "Multiple sizes (A4, A3, A2)",
+            "Source files",
+            "Social media versions",
+            "Fast turnaround",
+            "Print specifications"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹4,999",
+          "features": [
+            "5 poster designs",
+            "Unlimited revisions",
+            "All sizes",
+            "Complete source files",
+            "Animated versions",
+            "3D mockups",
+            "Print vendor coordination",
+            "Same-day option"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 14,
+      "name": "Social Media Creatives",
+      "categoryId": 2,
+      "description": "Professional social media graphics for Instagram, Facebook, LinkedIn, and other platforms. Posts, stories, reels, and cover images designed to stop the scroll and increase engagement. Consistent, on-brand designs that build recognition.",
+      "image": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "10 posts/month",
+            "2 platforms",
+            "Template-based designs",
+            "2 revisions per post",
+            "Standard turnaround",
+            "PNG files"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹6,999",
+          "features": [
+            "20 posts/month",
+            "All platforms",
+            "Custom designs",
+            "Unlimited revisions",
+            "Stories + Posts",
+            "Brand consistency",
+            "Content calendar",
+            "Source files"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "30 posts/month",
+            "All platforms + formats",
+            "Premium custom designs",
+            "Animated graphics",
+            "Reels covers",
+            "Carousel designs",
+            "Story highlights",
+            "Video thumbnails",
+            "Priority support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 15,
+      "name": "Packaging Design",
+      "categoryId": 2,
+      "description": "Product packaging design that stands out on shelves and drives sales. We create eye-catching labels, boxes, pouches, bottles, and containers that communicate your brand values and attract customers. Print-ready files with complete specifications.",
+      "image": "https://images.unsplash.com/photo-1588345921523-c2dcdb7f1dcd?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "1 packaging design",
+            "3 design concepts",
+            "3 revisions",
+            "Print-ready files",
+            "Die-cut templates",
+            "Label specifications"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,499",
+          "features": [
+            "2 product designs",
+            "Multiple concepts",
+            "Unlimited revisions",
+            "3D mockups",
+            "Print specifications",
+            "Vendor coordination",
+            "Product photography guidance"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "Complete packaging suite",
+            "Multiple product lines",
+            "Unlimited revisions",
+            "Premium 3D mockups",
+            "Complete brand guidelines",
+            "Unboxing experience design",
+            "Sustainability consultation",
+            "Production support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 16,
+      "name": "Menu Design (Restaurants)",
+      "categoryId": 2,
+      "description": "Beautiful, appetite-inducing menu designs for restaurants, cafes, and food businesses. Print and digital formats with professional food photography integration. QR code menus, table tents, and digital displays that enhance the dining experience.",
+      "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "Basic menu layout",
+            "Up to 30 items",
+            "2 revisions",
+            "Print-ready PDF",
+            "Single-page design",
+            "Standard fonts"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹4,499",
+          "features": [
+            "Professional design",
+            "Up to 60 items",
+            "Unlimited revisions",
+            "Multi-page layout",
+            "Food photography integration",
+            "QR code menu",
+            "Digital version"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹5,999",
+          "features": [
+            "Premium custom design",
+            "Unlimited items",
+            "Multiple menu versions",
+            "Seasonal updates",
+            "QR code + Digital display",
+            "Table tent designs",
+            "Drink menu",
+            "Dessert menu",
+            "Updates for 6 months"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 17,
+      "name": "Brochure & Flyers",
+      "categoryId": 2,
+      "description": "Professional brochure and flyer designs for marketing campaigns, events, and business promotions. Engaging layouts that communicate your message effectively and drive action. Perfect for trade shows, direct mail, and event distribution.",
+      "image": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹1,999",
+          "features": [
+            "1 design",
+            "Bi-fold or Tri-fold",
+            "3 revisions",
+            "Print-ready PDF",
+            "Standard turnaround"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹3,999",
+          "features": [
+            "2 designs",
+            "Multiple formats",
+            "Unlimited revisions",
+            "Digital + Print files",
+            "Both sides designed",
+            "Bleed & trim marks",
+            "Fast delivery"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹5,999",
+          "features": [
+            "3+ designs",
+            "All formats",
+            "Unlimited revisions",
+            "Premium stock recommendations",
+            "Die-cut options",
+            "Spot UV/Foil guidance",
+            "Direct mail template",
+            "Print vendor coordination"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 18,
+      "name": "Canva Template Design",
+      "categoryId": 2,
+      "description": "Custom Canva templates for easy editing and brand consistency. Perfect for businesses that want to create their own content while maintaining professional design standards. Includes training and setup to empower your team to create on-brand content.",
+      "image": "https://images.unsplash.com/photo-1561070791-36c11767b26a?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "5 templates",
+            "Social media posts",
+            "Editable elements",
+            "Brand colors setup",
+            "Tutorial video included"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹4,999",
+          "features": [
+            "15 templates",
+            "Multiple formats",
+            "Brand kit setup",
+            "Video tutorial",
+            "Instagram + Facebook",
+            "Stories templates",
+            "Font pairing"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹7,999",
+          "features": [
+            "30+ templates",
+            "Complete template library",
+            "All platforms",
+            "Advanced brand kit",
+            "Animated templates",
+            "Team setup",
+            "Video tutorials",
+            "Monthly updates",
+            "Ongoing support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 19,
+      "name": "Product Photography",
+      "categoryId": 3,
+      "description": "Professional product photography for e-commerce, catalogs, and marketing materials. Studio setup with perfect lighting, multiple angles, and expert editing to showcase your products at their best. Increase conversions with high-quality images that sell.",
+      "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "Up to 20 products",
+            "White background shots",
+            "Basic editing",
+            "High-resolution images",
+            "2 angles per product",
+            "Color correction"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Up to 50 products",
+            "Multiple angles (4-5 per product)",
+            "Advanced editing",
+            "Lifestyle shots",
+            "Shadow effects",
+            "Infographic overlays",
+            "360-degree option"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Up to 100 products",
+            "Complete e-commerce package",
+            "All angles",
+            "Lifestyle photography",
+            "Video clips",
+            "Model photography",
+            "Ghost mannequin effect",
+            "Same-day editing",
+            "Amazon/Flipkart ready"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 20,
+      "name": "Food Photography",
+      "categoryId": 3,
+      "description": "Mouth-watering food photography for restaurants, cafes, cloud kitchens, and food brands. Professional food styling and lighting that makes your dishes look irresistible. Perfect for menus, social media, delivery apps, and marketing materials.",
+      "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "Up to 15 dishes",
+            "Professional styling",
+            "Basic editing",
+            "2-3 angles per dish",
+            "Social media ready",
+            "Natural lighting setup"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,999",
+          "features": [
+            "Up to 25 dishes",
+            "Advanced styling",
+            "Multiple angles",
+            "Props included",
+            "Professional editing",
+            "Overhead + Close-up shots",
+            "Menu-ready images"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "Up to 30+ dishes",
+            "Premium styling",
+            "Video clips",
+            "Process shots",
+            "Complete menu shoot",
+            "Behind-the-scenes",
+            "Reels content",
+            "Chef portraits",
+            "Restaurant ambiance shots"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 21,
+      "name": "Real Estate Shoots",
+      "categoryId": 3,
+      "description": "Professional real estate photography and videography that showcases properties in the best light. HDR photos, drone shots, virtual tours, and walkthrough videos that attract serious buyers and help properties sell faster. Perfect for agents, developers, and property owners.",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹6,999",
+          "features": [
+            "Property photography",
+            "Up to 20 HDR photos",
+            "Basic editing",
+            "Interior + exterior shots",
+            "Twilight photography",
+            "Virtual staging option"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999",
+          "features": [
+            "Photography + Video",
+            "Up to 30 photos",
+            "Walkthrough video",
+            "Drone shots (if permitted)",
+            "HDR editing",
+            "Floor plan",
+            "Virtual tour"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹12,999",
+          "features": [
+            "Complete package",
+            "Unlimited photos",
+            "Cinematic video",
+            "Aerial drone footage",
+            "360° virtual tour",
+            "3D floor plan",
+            "Twilight + Day shots",
+            "Neighborhood highlights",
+            "Social media content"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 22,
+      "name": "Reels & Short Videos",
+      "categoryId": 3,
+      "description": "Engaging short-form video content for Instagram Reels, YouTube Shorts, and TikTok. Viral-worthy content with trending audio, effects, and storytelling that stops the scroll and drives engagement. Perfect for brand awareness and organic reach.",
+      "image": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "4 reels/month",
+            "Professional editing",
+            "Trending music & effects",
+            "Caption writing",
+            "Hashtag research",
+            "Posting schedule"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,999",
+          "features": [
+            "8 reels/month",
+            "Script writing",
+            "Motion graphics",
+            "Trending formats",
+            "Hook optimization",
+            "CTA overlays",
+            "Hashtag strategy",
+            "Performance analysis"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹11,999",
+          "features": [
+            "12 reels/month",
+            "Complete production",
+            "Professional filming",
+            "Advanced effects",
+            "Viral optimization",
+            "Trend monitoring",
+            "A/B testing",
+            "Influencer collaboration guidance",
+            "Weekly strategy calls"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 23,
+      "name": "YouTube Video Production",
+      "categoryId": 3,
+      "description": "Complete YouTube video production from concept to publish. Professional filming, editing, thumbnails, and SEO optimization to grow your channel. We handle everything so you can focus on your message while we make you look professional.",
+      "image": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "2 videos/month",
+            "Professional filming",
+            "Video editing",
+            "Custom thumbnails",
+            "Basic SEO",
+            "End screen setup"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "4 videos/month",
+            "Script writing",
+            "Professional editing",
+            "Motion graphics",
+            "SEO optimization",
+            "Thumbnail testing",
+            "Channel branding",
+            "Upload & scheduling"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "8 videos/month",
+            "Complete production",
+            "Advanced scripting",
+            "Cinematic editing",
+            "Animations",
+            "Intro/Outro",
+            "Shorts from long videos",
+            "Analytics review",
+            "Growth strategy",
+            "Monetization guidance"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 24,
+      "name": "Ad Shoot (Commercial Ads)",
+      "categoryId": 3,
+      "description": "Professional commercial ad shoots for TV, social media, and digital platforms. From concept development to final delivery with professional crew, equipment, and post-production. Create compelling video ads that drive sales and brand awareness.",
+      "image": "https://images.unsplash.com/photo-1492619424567-fbf891d42f7c?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Standard",
+          "price": "₹24,999",
+          "features": [
+            "30-second ad",
+            "Professional crew (3-4 people)",
+            "Location shoot",
+            "Actor coordination",
+            "Complete editing",
+            "Color grading",
+            "Sound design",
+            "Multiple formats"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Premium",
+          "price": "₹49,999",
+          "features": [
+            "60-second ad",
+            "Full production team",
+            "Multiple locations",
+            "Professional actors",
+            "Motion graphics",
+            "VFX if needed",
+            "Multiple versions",
+            "Drone footage",
+            "Complete post-production",
+            "Music licensing"
+          ],
+          "popular": true
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 25,
+      "name": "Drone Shoots",
+      "categoryId": 3,
+      "description": "Stunning aerial photography and videography using professional drones. Capture breathtaking bird's-eye views for real estate, events, tourism, construction progress, and promotional videos. Licensed pilots with 4K/6K cameras for cinematic quality footage.",
+      "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "1-hour shoot",
+            "Edited photos (20)",
+            "Basic video (1-2 min)",
+            "4K quality",
+            "Single location",
+            "Basic color grading"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹11,999",
+          "features": [
+            "2-hour shoot",
+            "Edited photos (40)",
+            "Cinematic video (3-5 min)",
+            "Multiple angles",
+            "2 locations",
+            "Advanced editing",
+            "Music integration"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "3-hour shoot",
+            "Unlimited photos",
+            "Complete cinematic package",
+            "Multiple locations",
+            "Raw footage included",
+            "360° aerial shots",
+            "Hyperlapse",
+            "Same-day delivery option",
+            "FPV drone option"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 26,
+      "name": "Video Editing",
+      "categoryId": 3,
+      "description": "Professional video editing for all types of content - YouTube videos, ads, corporate videos, social media content, and events. Expert color correction, transitions, motion graphics, sound design, and storytelling to make your raw footage shine.",
+      "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "Up to 5 min video",
+            "Basic editing & cuts",
+            "Color correction",
+            "Background music",
+            "Title slides",
+            "Standard turnaround (3-5 days)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹5,999",
+          "features": [
+            "Up to 15 min video",
+            "Advanced editing",
+            "Motion graphics",
+            "Sound design",
+            "Transitions & effects",
+            "Subtitles",
+            "Fast turnaround (2-3 days)"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "Up to 30 min video",
+            "Cinematic editing",
+            "Advanced motion graphics",
+            "Custom animations",
+            "Professional color grading",
+            "Audio mixing",
+            "Multiple revisions",
+            "Same-day option",
+            "Multiple formats"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 27,
+      "name": "Daily Post Creation",
+      "categoryId": 4,
+      "description": "Consistent daily social media posts designed to engage your audience and maintain active presence across all platforms. Never miss a day with our reliable content creation service. Custom graphics, engaging captions, and strategic posting to build your brand.",
+      "image": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "5 posts/week",
+            "2 platforms",
+            "Custom graphics",
+            "Caption writing",
+            "Hashtag research",
+            "Stock images included"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,999",
+          "features": [
+            "7 posts/week",
+            "All platforms",
+            "Premium designs",
+            "Engaging captions",
+            "Hashtags included",
+            "Posting schedule",
+            "Monthly analytics"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹10,999",
+          "features": [
+            "Daily posts + Stories",
+            "All platforms",
+            "Advanced designs",
+            "Copywriting",
+            "Trending content",
+            "Community management",
+            "Engagement strategy",
+            "Weekly reporting"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 28,
+      "name": "Reel Creation",
+      "categoryId": 4,
+      "description": "Viral-worthy Instagram Reels and short videos created with trending audio, effects, and engaging storytelling. Get more reach, followers, and engagement with scroll-stopping reels optimized for the algorithm. Professional editing and trend monitoring included.",
+      "image": "https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "4 reels/month",
+            "Trending audio selection",
+            "Basic effects",
+            "Caption writing",
+            "Hashtag strategy",
+            "Posting guidance"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999",
+          "features": [
+            "8 reels/month",
+            "Advanced editing",
+            "Motion graphics",
+            "Script included",
+            "Hook optimization",
+            "Trend monitoring",
+            "Performance tracking"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "12 reels/month",
+            "Premium production",
+            "Professional filming",
+            "Advanced effects",
+            "Viral strategy",
+            "Competitor analysis",
+            "A/B testing",
+            "Growth consulting"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 29,
+      "name": "Caption Writing",
+      "categoryId": 4,
+      "description": "Compelling, conversion-focused captions that drive engagement, tell your brand story, and include strategic calls-to-action. Professional copywriting that speaks to your audience, builds community, and converts followers into customers. Consistent brand voice across all posts.",
+      "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹1,999",
+          "features": [
+            "15 captions/month",
+            "Basic copywriting",
+            "Emoji integration",
+            "CTA included",
+            "Brand voice",
+            "Character limits optimized"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹3,999",
+          "features": [
+            "30 captions/month",
+            "Advanced copywriting",
+            "Storytelling approach",
+            "Strong CTAs",
+            "Question hooks",
+            "Engagement prompts",
+            "Hashtag integration"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹5,999",
+          "features": [
+            "60 captions/month",
+            "Premium copywriting",
+            "Sales-focused",
+            "Viral hooks",
+            "Carousel scripts",
+            "Story captions",
+            "Trend adaptation",
+            "Performance analysis"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 30,
+      "name": "Hashtag Strategy",
+      "categoryId": 4,
+      "description": "Data-driven, research-based hashtag strategies to increase reach, discoverability, and engagement on social media platforms. We analyze trending hashtags, competitor strategies, and industry-specific tags to create custom hashtag sets that get your content discovered.",
+      "image": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "Industry research",
+            "30 researched hashtags",
+            "Mix of popular & niche",
+            "Monthly update",
+            "Usage guide"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹3,999",
+          "features": [
+            "Competitor analysis",
+            "60 hashtags",
+            "Advanced mix strategy",
+            "Bi-weekly updates",
+            "Performance tracking",
+            "Trending tags"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹4,999",
+          "features": [
+            "Complete hashtag ecosystem",
+            "100+ hashtags",
+            "Custom category sets",
+            "Weekly updates",
+            "Performance analytics",
+            "Trend monitoring",
+            "Growth strategy",
+            "Platform-specific optimization"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 31,
+      "name": "Content Calendar Planning",
+      "categoryId": 4,
+      "description": "Strategic content calendar planning to ensure consistent posting, seasonal content, campaign coordination, and optimal audience engagement. Never run out of content ideas with our comprehensive planning service. Align your content with business goals and marketing campaigns.",
+      "image": "https://images.unsplash.com/photo-1506784242126-2a0b0b89c56a?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "Monthly calendar",
+            "Content themes",
+            "Posting schedule",
+            "Holiday planning",
+            "Platform allocation",
+            "Content types mix"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹6,999",
+          "features": [
+            "Quarterly calendar",
+            "Campaign planning",
+            "Multiple platforms",
+            "Seasonal strategy",
+            "Analytics review",
+            "Competitor insights",
+            "Content pillars"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "Annual calendar",
+            "Complete strategy",
+            "All platforms",
+            "Campaign integration",
+            "Product launch planning",
+            "Event coordination",
+            "Influencer collab timing",
+            "Paid ads alignment",
+            "Monthly review calls"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 32,
+      "name": "Business Website",
+      "categoryId": 5,
+      "description": "Professional business website with modern design, mobile responsiveness, and SEO optimization. Custom-built to showcase your brand, products, and services with fast loading speeds and user-friendly navigation. Perfect for establishing a strong online presence and credibility.",
+      "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹14,999",
+          "features": [
+            "5-page responsive website",
+            "Modern professional design",
+            "Contact form & email",
+            "Basic SEO optimization",
+            "Mobile-friendly",
+            "Google Maps integration",
+            "Social media links",
+            "1 month free hosting"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹24,999",
+          "features": [
+            "10-page custom website",
+            "Premium design",
+            "CMS integration (WordPress)",
+            "Advanced SEO setup",
+            "Blog section",
+            "Image gallery",
+            "Social media integration",
+            "Contact forms",
+            "3 months free hosting",
+            "2 rounds of revisions"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹39,999",
+          "features": [
+            "Unlimited pages",
+            "Custom functionality",
+            "E-commerce ready",
+            "Advanced CMS",
+            "Complete SEO package",
+            "Premium plugins",
+            "Live chat integration",
+            "Analytics setup",
+            "6 months free hosting",
+            "Priority support",
+            "Unlimited revisions"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 33,
+      "name": "E-commerce Website",
+      "categoryId": 5,
+      "description": "Full-featured e-commerce website with secure payment gateway, product catalog management, shopping cart, inventory tracking, and order management system. Built on powerful platforms like WooCommerce or Shopify. Turn your business into a 24/7 online store with seamless customer experience.",
+      "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹24,999",
+          "features": [
+            "Up to 50 products",
+            "Shopping cart",
+            "Payment gateway integration",
+            "Product categories",
+            "Mobile responsive",
+            "Basic SEO",
+            "SSL certificate",
+            "Order management",
+            "Customer accounts",
+            "1 month support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹39,999",
+          "features": [
+            "Up to 200 products",
+            "Multiple payment options",
+            "Advanced product filters",
+            "Wishlist & reviews",
+            "Coupon codes",
+            "Inventory management",
+            "Email notifications",
+            "Shipping calculator",
+            "Analytics integration",
+            "3 months support",
+            "Product variations"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹59,999",
+          "features": [
+            "Unlimited products",
+            "Multi-vendor marketplace",
+            "Advanced shipping options",
+            "Subscription products",
+            "Loyalty programs",
+            "Custom design",
+            "Marketing automation",
+            "Abandoned cart recovery",
+            "Advanced analytics",
+            "Mobile app integration",
+            "6 months priority support",
+            "Custom features"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 34,
+      "name": "Landing Pages",
+      "categoryId": 5,
+      "description": "High-converting, conversion-optimized landing pages designed specifically for marketing campaigns, product launches, webinars, and lead generation. Strategic layout, compelling copy, and clear calls-to-action to maximize conversions. Fast-loading pages optimized for all devices with integrated analytics tracking.",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "1 custom landing page",
+            "Mobile responsive design",
+            "Lead capture form",
+            "Basic analytics setup",
+            "Fast loading",
+            "Social proof section",
+            "Thank you page",
+            "1 revision round"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999",
+          "features": [
+            "3 landing pages",
+            "Premium design",
+            "A/B testing ready",
+            "Advanced forms",
+            "Email integration",
+            "CRM connection",
+            "Countdown timers",
+            "Video integration",
+            "Exit-intent popups",
+            "2 revision rounds"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "5 landing pages",
+            "Custom animations",
+            "Multi-step forms",
+            "Payment integration",
+            "Advanced tracking",
+            "Heatmap setup",
+            "Chat integration",
+            "Full CRM automation",
+            "Personalization",
+            "Split testing setup",
+            "Conversion optimization",
+            "Unlimited revisions"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 35,
+      "name": "Mobile App Development",
+      "categoryId": 5,
+      "description": "Custom native and cross-platform mobile app development for Android and iOS. From initial concept and wireframing to design, development, testing, and app store deployment. Feature-rich apps with stunning UI/UX, secure backend, and seamless performance. Post-launch support included.",
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹49,999",
+          "features": [
+            "Single platform (Android OR iOS)",
+            "Up to 8 screens",
+            "Standard UI design",
+            "Basic features",
+            "User authentication",
+            "App store submission",
+            "Source code",
+            "1 month support",
+            "Testing included"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹79,999",
+          "features": [
+            "Cross-platform (React Native)",
+            "Up to 15 screens",
+            "Custom UI/UX design",
+            "Advanced features",
+            "Backend integration",
+            "Push notifications",
+            "Analytics setup",
+            "Both stores submission",
+            "2 months support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹1,29,999",
+          "features": [
+            "Native iOS + Android",
+            "Unlimited screens",
+            "Premium custom design",
+            "Complex features",
+            "Custom backend development",
+            "Payment gateway",
+            "Admin panel",
+            "API integration",
+            "Offline mode",
+            "Advanced security",
+            "3 months priority support",
+            "App maintenance"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 36,
+      "name": "UI/UX Design",
+      "categoryId": 5,
+      "description": "Professional user interface and user experience design for websites, mobile apps, and digital products. Data-driven design process including user research, wireframing, prototyping, and pixel-perfect final designs. Create intuitive, beautiful interfaces that users love. Complete design system and developer handoff included.",
+      "image": "https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "Up to 5 screens",
+            "User flow analysis",
+            "Wireframes",
+            "Basic prototype",
+            "Mobile & desktop design",
+            "Design files (Figma/Adobe XD)",
+            "2 revision rounds",
+            "Style guide"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹19,999",
+          "features": [
+            "Up to 15 screens",
+            "User research",
+            "Interactive prototype",
+            "Responsive design",
+            "Micro-interactions",
+            "Complete design system",
+            "Icon set",
+            "Developer handoff",
+            "3 revision rounds",
+            "Usability testing"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹34,999",
+          "features": [
+            "Up to 30 screens",
+            "Comprehensive user research",
+            "High-fidelity prototype",
+            "Animation design",
+            "Accessibility compliance",
+            "Design system library",
+            "Custom illustrations",
+            "Multiple device sizes",
+            "A/B test designs",
+            "Unlimited revisions",
+            "Ongoing consultation"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 37,
+      "name": "Website Maintenance",
+      "categoryId": 5,
+      "description": "Comprehensive ongoing website maintenance, updates, security monitoring, performance optimization, and technical support to keep your website running smoothly, securely, and efficiently. Regular backups, uptime monitoring, plugin/theme updates, and content changes. Peace of mind with professional website care.",
+      "image": "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999/mo",
+          "features": [
+            "Monthly security updates",
+            "Malware scanning",
+            "Weekly backups",
+            "Uptime monitoring",
+            "Plugin/theme updates",
+            "Basic content changes (2 hrs/mo)",
+            "Email support",
+            "Performance monitoring"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹4,999/mo",
+          "features": [
+            "Weekly updates",
+            "Daily backups",
+            "Security hardening",
+            "Performance optimization",
+            "Content updates (5 hrs/mo)",
+            "Image optimization",
+            "SEO monitoring",
+            "Priority email support",
+            "Monthly reports"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹7,999/mo",
+          "features": [
+            "Daily monitoring",
+            "Real-time backups",
+            "Advanced security",
+            "Speed optimization",
+            "Unlimited content changes",
+            "Emergency support",
+            "Custom development (8 hrs/mo)",
+            "24/7 monitoring",
+            "Dedicated account manager",
+            "Weekly reports"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 38,
+      "name": "Influencer Marketing",
+      "categoryId": 6,
+      "description": "Strategic influencer marketing campaigns connecting your brand with relevant content creators and influencers across Instagram, YouTube, and other social platforms. End-to-end campaign management from influencer research and outreach to content collaboration, campaign execution, and detailed performance tracking. Authentic partnerships that drive real results.",
+      "image": "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "3 micro-influencers (5K-50K followers)",
+            "Influencer research & vetting",
+            "Campaign strategy",
+            "Outreach & negotiation",
+            "Content brief creation",
+            "Campaign coordination",
+            "Basic performance report",
+            "1 platform focus"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹19,999",
+          "features": [
+            "5 influencers (mix of micro & mid-tier)",
+            "Multi-platform campaign",
+            "Advanced audience analysis",
+            "Contract management",
+            "Content creation oversight",
+            "Usage rights negotiation",
+            "Detailed ROI analytics",
+            "Competitor benchmarking",
+            "Campaign optimization"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹34,999",
+          "features": [
+            "10+ influencers (all tiers)",
+            "Celebrity influencer connections",
+            "Comprehensive campaign strategy",
+            "Multi-channel activation",
+            "Professional content production",
+            "Long-term partnerships",
+            "Advanced analytics dashboard",
+            "Influencer relationship management",
+            "Performance-based optimization",
+            "Monthly strategy calls"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 39,
+      "name": "Paid Campaign Management",
+      "categoryId": 6,
+      "description": "Expert paid advertising campaign management across Google Ads, Facebook Ads, Instagram Ads, LinkedIn Ads, and more. Data-driven strategy, creative ad development, precise targeting, continuous optimization, and detailed performance tracking. Maximize your ad spend ROI with professional campaign management that converts clicks into customers.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "Single platform management",
+            "Campaign setup & launch",
+            "Audience research & targeting",
+            "Ad creative consultation",
+            "Budget optimization",
+            "Weekly performance reports",
+            "Basic A/B testing",
+            "Monthly strategy review"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "Multi-platform campaigns (2-3 platforms)",
+            "Advanced targeting strategies",
+            "Custom audience creation",
+            "Remarketing campaigns",
+            "Daily monitoring & optimization",
+            "Ad creative design",
+            "Landing page optimization",
+            "Conversion tracking setup",
+            "Bi-weekly reporting",
+            "Competitor analysis"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "All major platforms",
+            "Comprehensive funnel strategy",
+            "Advanced audience segmentation",
+            "Dynamic remarketing",
+            "Real-time bid optimization",
+            "Professional ad creative production",
+            "Extensive A/B testing",
+            "Conversion rate optimization",
+            "Weekly performance calls",
+            "Dedicated account manager",
+            "Custom analytics dashboard"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 40,
+      "name": "PR & Media Coverage",
+      "categoryId": 6,
+      "description": "Professional public relations and media coverage services to build brand visibility, credibility, and reputation. Expert press release writing, strategic media outreach, journalist relationships, and coverage in top publications. Position your brand as an industry leader with consistent, positive media presence and reputation management.",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹12,999",
+          "features": [
+            "2 professional press releases",
+            "Media list creation (50+ contacts)",
+            "Email outreach campaign",
+            "Online PR distribution",
+            "Social media amplification",
+            "Coverage monitoring",
+            "Monthly report",
+            "Brand messaging guide"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹19,999",
+          "features": [
+            "4 press releases",
+            "Targeted media list (100+ contacts)",
+            "Multi-channel outreach",
+            "Follow-up calls",
+            "Interview coordination",
+            "Media kit creation",
+            "Crisis communication plan",
+            "Online reputation monitoring",
+            "Bi-weekly reports"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹29,999",
+          "features": [
+            "6 press releases",
+            "Premium media relationships",
+            "Guaranteed placements (2-3)",
+            "TV/radio pitch support",
+            "Executive thought leadership",
+            "Crisis management 24/7",
+            "Influencer partnerships",
+            "Event PR support",
+            "Reputation management",
+            "Dedicated PR manager",
+            "Weekly updates"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 41,
+      "name": "YouTube Ads",
+      "categoryId": 6,
+      "description": "Strategic YouTube advertising campaigns to reach your target audience with compelling video ads. Skippable in-stream ads, non-skippable ads, bumper ads, and discovery ads optimized for maximum engagement and conversions. Professional campaign setup, audience targeting, creative optimization, and performance tracking to grow your brand on the world's second-largest search engine.",
+      "image": "https://images.unsplash.com/photo-1611162618479-ee3d24aaef0b?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "Ad spend up to ₹30,000",
+            "Campaign setup & strategy",
+            "1-2 video ad formats",
+            "Audience research & targeting",
+            "Basic video editing support",
+            "Weekly performance monitoring",
+            "Monthly reporting",
+            "Optimization recommendations"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "Ad spend up to ₹75,000",
+            "Multiple ad formats",
+            "Advanced targeting (demographics, interests, custom intent)",
+            "Remarketing campaigns",
+            "Video creative consultation",
+            "A/B testing",
+            "Conversion tracking",
+            "Bi-weekly optimization",
+            "Detailed analytics reports"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Ad spend up to ₹1,50,000",
+            "Full funnel strategy",
+            "All video ad formats",
+            "Advanced audience segmentation",
+            "Professional video ad production",
+            "YouTube SEO optimization",
+            "Competitor analysis",
+            "Real-time optimization",
+            "Custom audience creation",
+            "Weekly strategy calls",
+            "Advanced reporting dashboard"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 42,
+      "name": "Lead Generation Campaigns",
+      "categoryId": 6,
+      "description": "High-performance lead generation campaigns designed to attract, capture, and convert qualified prospects into sales-ready leads for your business. Multi-channel approach including landing pages, paid ads, lead magnets, email nurturing, and CRM integration. Fill your sales pipeline with quality leads that actually convert into customers.",
+      "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹11,999",
+          "features": [
+            "1 custom landing page",
+            "Lead magnet creation",
+            "Facebook/Instagram lead ads",
+            "Lead capture forms",
+            "Email autoresponder setup",
+            "Basic CRM setup",
+            "Lead tracking",
+            "Monthly performance report"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹19,999",
+          "features": [
+            "2-3 landing pages",
+            "Multi-channel campaigns (social + search)",
+            "Advanced lead magnets",
+            "CRM integration & automation",
+            "Lead scoring system",
+            "Email nurture sequences",
+            "Retargeting campaigns",
+            "A/B testing",
+            "Bi-weekly optimization",
+            "Detailed analytics"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹29,999",
+          "features": [
+            "Multiple landing pages",
+            "Full-funnel strategy",
+            "Multi-platform campaigns",
+            "Premium lead magnets",
+            "Advanced CRM automation",
+            "Lead qualification system",
+            "Sales team integration",
+            "Chatbot for lead capture",
+            "LinkedIn lead gen",
+            "Webinar funnel setup",
+            "Weekly reporting & optimization",
+            "Dedicated growth manager"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 43,
+      "name": "Business Registration",
+      "categoryId": 7,
+      "description": "Complete business registration and incorporation services for startups and new businesses. Expert assistance with company registration, GST registration, PAN, TAN, legal documentation, and compliance. Fast, hassle-free process to get your business legally established. Includes all government fees, documentation, and expert consultation throughout the registration journey.",
+      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "Company name search & approval",
+            "Sole proprietorship registration",
+            "Basic legal documentation",
+            "GST registration",
+            "PAN application",
+            "Digital signature certificate",
+            "Government fee included",
+            "Expert consultation"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Private Limited Company registration",
+            "Complete incorporation process",
+            "MOA & AOA preparation",
+            "GST + PAN + TAN",
+            "DIN for directors",
+            "All compliance documentation",
+            "Bank account opening support",
+            "First-year compliance calendar"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Complete business setup package",
+            "LLP or Pvt Ltd registration",
+            "Trademark search & application",
+            "MSME/Udyam registration",
+            "Import-export code (IEC)",
+            "Professional tax registration",
+            "EPF & ESI registration",
+            "Legal advisory (3 months)",
+            "Compliance management"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 44,
+      "name": "GST Services",
+      "categoryId": 7,
+      "description": "Comprehensive GST compliance and filing services for businesses of all sizes. Expert handling of GST registration, monthly/quarterly returns (GSTR-1, GSTR-3B, GSTR-9), input tax credit reconciliation, GST notices, and consultations. Stay compliant and avoid penalties with professional GST management. Timely filing guaranteed with expert support.",
+      "image": "https://images.unsplash.com/photo-1554224311-beee4ece8e21?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999/mo",
+          "features": [
+            "Monthly GST return filing (GSTR-1 & 3B)",
+            "Basic compliance check",
+            "Invoice reconciliation",
+            "Email & chat support",
+            "Late fee calculation",
+            "Filing reminders",
+            "Annual return (GSTR-9)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹4,999/mo",
+          "features": [
+            "Complete GST filing",
+            "ITC reconciliation",
+            "E-way bill support",
+            "GST notice handling",
+            "Quarterly compliance review",
+            "Expert tax consultation",
+            "Priority support",
+            "Tax planning advice",
+            "Refund assistance"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹7,999/mo",
+          "features": [
+            "Full GST management",
+            "Advanced ITC optimization",
+            "Multi-state GST handling",
+            "Audit support",
+            "GST litigation support",
+            "Monthly compliance call",
+            "Dedicated CA/expert",
+            "Software integration",
+            "Annual compliance package",
+            "24/7 support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 45,
+      "name": "Legal Documentation",
+      "categoryId": 7,
+      "description": "Professional legal document preparation, drafting, and review services for businesses. Expert creation of contracts, agreements, NDAs, partnership deeds, employment contracts, and other business documents. Legally sound documentation customized to your specific needs, reviewed by experienced legal professionals to protect your business interests.",
+      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999",
+          "features": [
+            "Standard legal templates",
+            "Basic customization",
+            "Up to 2 documents",
+            "Legal review by expert",
+            "Digital delivery",
+            "1 round of revisions",
+            "Common docs (NDA, service agreement)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹7,999",
+          "features": [
+            "Custom document drafting",
+            "Up to 5 documents",
+            "Unlimited revisions",
+            "Expert legal consultation",
+            "Clause negotiation support",
+            "Advanced customization",
+            "All business documents",
+            "Notarization support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Unlimited documents",
+            "Complex legal drafting",
+            "Multi-party agreements",
+            "International contracts",
+            "Legal advisory (6 months)",
+            "Contract negotiation support",
+            "Ongoing legal consultation",
+            "Litigation-ready documents",
+            "Dedicated legal expert"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 46,
+      "name": "Accounting Services",
+      "categoryId": 7,
+      "description": "Professional accounting, bookkeeping, and financial management services for small and medium businesses. Expert handling of day-to-day bookkeeping, bank reconciliation, financial statements, tax preparation, payroll management, and financial analysis. Stay on top of your business finances with accurate, timely accounting that supports growth and compliance.",
+      "image": "https://images.unsplash.com/photo-1554224311-beee4ece8e21?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999/mo",
+          "features": [
+            "Daily bookkeeping",
+            "Expense tracking",
+            "Monthly bank reconciliation",
+            "Profit & loss statements",
+            "Balance sheet",
+            "Cash flow reporting",
+            "Income tax filing support",
+            "Email support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999/mo",
+          "features": [
+            "Complete accounting services",
+            "Accounts payable/receivable",
+            "Payroll processing",
+            "Financial statement analysis",
+            "Tax planning & filing",
+            "Quarterly financial reviews",
+            "Budget preparation",
+            "Financial advisory",
+            "Priority support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹15,999/mo",
+          "features": [
+            "Full financial management",
+            "Advanced analytics",
+            "Multi-entity accounting",
+            "Inventory accounting",
+            "Cost analysis",
+            "Financial forecasting",
+            "CFO-level advisory",
+            "Audit support",
+            "Investment tracking",
+            "Dedicated accountant",
+            "Monthly strategy calls"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 47,
+      "name": "Trademark Registration",
+      "categoryId": 7,
+      "description": "Complete trademark registration and intellectual property protection services to legally secure your brand name, logo, and tagline. Expert handling of trademark search, application filing, objection responses, and registration certificate. Protect your brand identity from infringement and build valuable brand assets. Full support from search to certificate delivery.",
+      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹6,999",
+          "features": [
+            "Comprehensive trademark search",
+            "Single class filing (45 classes available)",
+            "Application drafting",
+            "Government fee included",
+            "Filing with Trademark Registry",
+            "Status tracking",
+            "Basic objection support",
+            "Registration updates"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹11,999",
+          "features": [
+            "Detailed trademark search",
+            "2 class filings",
+            "Logo design consultation",
+            "Priority filing",
+            "Objection handling (1 response)",
+            "Vienna codification",
+            "Status monitoring",
+            "Registration certificate",
+            "1-year watch service"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹19,999",
+          "features": [
+            "Extensive IP search",
+            "3+ class filings",
+            "Comprehensive objection handling",
+            "Opposition defense",
+            "Hearing representation",
+            "Multi-jurisdiction advice",
+            "Brand protection strategy",
+            "Renewal reminders",
+            "3-year watch service",
+            "IP legal consultation"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 48,
+      "name": "Amazon/Flipkart Setup",
+      "categoryId": 8,
+      "description": "Complete seller account setup and onboarding for Amazon, Flipkart, and other e-commerce marketplaces. Expert assistance with account creation, verification, catalog setup, brand registry, and launch preparation. Get your online store ready to sell with professional setup that ensures compliance and maximizes visibility from day one.",
+      "image": "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "Single marketplace account (Amazon OR Flipkart)",
+            "Account creation & verification",
+            "Basic catalog setup",
+            "Category approval",
+            "5 product listings",
+            "Basic listing optimization",
+            "Seller central training",
+            "Documentation support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Both Amazon & Flipkart accounts",
+            "Complete account setup",
+            "Brand registry application",
+            "Enhanced brand content (A+ content)",
+            "15 product listings",
+            "Advertising account setup",
+            "Inventory planning",
+            "Fulfillment setup (FBA/FBF)",
+            "Seller training session"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Multi-marketplace setup (Amazon, Flipkart, Meesho, etc.)",
+            "Premium brand registry",
+            "Advanced catalog management",
+            "30+ product listings",
+            "Advertising campaign launch",
+            "Inventory management system",
+            "Professional product photography",
+            "Enhanced content creation",
+            "90-day post-launch support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 49,
+      "name": "Product Listing Optimization",
+      "categoryId": 8,
+      "description": "Professional product listing optimization for e-commerce marketplaces to boost visibility, rankings, and conversions. Expert keyword research, SEO-optimized titles and descriptions, enhanced images, bullet points, A+ content, and backend optimization. Turn your listings into conversion machines that rank higher and sell more.",
+      "image": "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹2,999",
+          "features": [
+            "Up to 10 products",
+            "Keyword research & optimization",
+            "SEO title optimization",
+            "Bullet points refinement",
+            "Basic product description",
+            "Backend keyword optimization",
+            "Category optimization",
+            "Basic image editing"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹5,999",
+          "features": [
+            "Up to 30 products",
+            "Advanced keyword research",
+            "Complete listing optimization",
+            "A+ content creation",
+            "Competitor analysis",
+            "Enhanced bullet points",
+            "Professional descriptions",
+            "Image optimization & infographics",
+            "Video integration"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹9,999",
+          "features": [
+            "Up to 60 products",
+            "Comprehensive SEO strategy",
+            "Premium A+ content with modules",
+            "Professional product photography",
+            "360-degree images",
+            "Video production",
+            "Variation optimization",
+            "Ongoing keyword monitoring",
+            "Monthly performance reports",
+            "Listing audit & updates"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 50,
+      "name": "Catalog Design",
+      "categoryId": 8,
+      "description": "Professional product catalog design for e-commerce, wholesale, B2B, and retail businesses. Beautifully designed catalogs in both print and digital formats that showcase your products effectively. Custom layouts, professional typography, brand-aligned design, and interactive digital features. Perfect for sales presentations, trade shows, and customer outreach.",
+      "image": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "Up to 20 products",
+            "Professional layout design",
+            "Print-ready PDF (300 DPI)",
+            "Brand color integration",
+            "Product categorization",
+            "Basic image editing",
+            "2 rounds of revisions",
+            "Digital flipbook version"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Up to 40 products",
+            "Premium design template",
+            "Interactive PDF with links",
+            "Advanced image editing",
+            "Custom page layouts",
+            "Price list integration",
+            "Social media snippets",
+            "3 rounds of revisions"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Up to 80 products",
+            "Custom catalog design",
+            "Interactive digital catalog",
+            "Video integration",
+            "Clickable product links",
+            "QR codes",
+            "Mobile-optimized version",
+            "Print & digital formats",
+            "Product photography guidance",
+            "Unlimited revisions",
+            "Multi-language support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 51,
+      "name": "Order Management Setup",
+      "categoryId": 8,
+      "description": "Professional setup and configuration of order management systems (OMS) for your e-commerce business. Streamline inventory tracking, order processing, shipping management, and customer communications across multiple sales channels. Automated workflows, real-time inventory sync, and integrated shipping solutions to save time and reduce errors.",
+      "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "Basic OMS platform setup",
+            "Single marketplace integration",
+            "Inventory management setup",
+            "Order tracking system",
+            "Shipping partner configuration",
+            "Basic automation rules",
+            "User training (2 hours)",
+            "Email support (1 month)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "Advanced OMS setup",
+            "Multi-channel integration (3-5 channels)",
+            "Real-time inventory sync",
+            "Automated order routing",
+            "Multiple shipping integrations",
+            "Customer notification automation",
+            "Returns management",
+            "Comprehensive training",
+            "2 months support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Enterprise OMS configuration",
+            "Unlimited channel integration",
+            "Advanced inventory analytics",
+            "Custom automation workflows",
+            "Warehouse management integration",
+            "Multi-location inventory",
+            "Advanced reporting dashboard",
+            "API integrations",
+            "Dedicated setup manager",
+            "3 months priority support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 52,
+      "name": "Salon Marketing",
+      "categoryId": 9,
+      "description": "Comprehensive digital marketing solutions specifically designed for salons, spas, and beauty parlors. Attract new clients and retain existing ones with stunning social media content, professional photography, local SEO, Google My Business optimization, and customer engagement campaigns. Showcase your work, fill appointment slots, and build a loyal client base.",
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹6,999",
+          "features": [
+            "12 social media posts/month",
+            "Google Business optimization",
+            "Basic service photography (15 images)",
+            "Monthly content calendar",
+            "Review generation strategy",
+            "Story posts (8/month)",
+            "Basic customer engagement"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹11,999",
+          "features": [
+            "20 posts + 15 stories/month",
+            "Professional before/after photography",
+            "Video content (2 reels/month)",
+            "Complete social media management",
+            "Local SEO optimization",
+            "WhatsApp marketing campaigns",
+            "Birthday/anniversary offers",
+            "Customer loyalty program setup"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹17,999",
+          "features": [
+            "Daily content (posts + stories)",
+            "Premium photography & videography",
+            "5 reels/month",
+            "Influencer collaborations",
+            "Google & Facebook ads",
+            "Appointment booking system",
+            "SMS marketing",
+            "Customer retention campaigns",
+            "Reputation management",
+            "Monthly analytics reports"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 53,
+      "name": "Restaurant Marketing",
+      "categoryId": 9,
+      "description": "Specialized digital marketing for restaurants, cafes, cloud kitchens, and food businesses. Mouth-watering food photography, engaging social media content, menu design, Zomato/Swiggy optimization, Google My Business management, and customer acquisition campaigns. Fill tables, boost online orders, and build a hungry following of loyal customers.",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "Professional food photography (20 dishes)",
+            "15 social media posts/month",
+            "Google Business listing setup",
+            "Menu optimization",
+            "Basic Zomato/Swiggy profile",
+            "Review management",
+            "Story posts (10/month)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "Premium food photography (35 dishes)",
+            "25 posts + 20 stories/month",
+            "Food video content (2 videos)",
+            "Complete Zomato/Swiggy optimization",
+            "Digital menu design",
+            "Online ordering setup",
+            "Local food blogger outreach",
+            "Offer & promotion campaigns"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹21,999",
+          "features": [
+            "Extensive food photography & styling (50+ dishes)",
+            "Daily social media content",
+            "5 professional food videos/month",
+            "Influencer marketing",
+            "Paid advertising (Google + Social)",
+            "Complete delivery app management",
+            "Customer loyalty program",
+            "SMS & email marketing",
+            "Monthly promotional events",
+            "Reputation management"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 54,
+      "name": "Clinic/Hospital Marketing",
+      "categoryId": 9,
+      "description": "Specialized healthcare marketing services for clinics, hospitals, doctors, dental practices, and medical practitioners. Patient acquisition through local SEO, Google My Business optimization, educational content, online reputation management, and compliant advertising. Build trust, attract new patients, and grow your practice with ethical, results-driven healthcare marketing.",
+      "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "Google Business setup & optimization",
+            "15 educational social posts/month",
+            "Patient review management",
+            "Basic local SEO",
+            "Appointment booking setup",
+            "Health tips content",
+            "Professional profile creation"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹16,999",
+          "features": [
+            "Complete social media management",
+            "25 posts + educational content",
+            "Advanced local SEO",
+            "Patient testimonial videos",
+            "Online reputation management",
+            "Health blog writing (4 articles/month)",
+            "Email newsletters",
+            "Online consultation setup"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Comprehensive digital presence",
+            "Daily content (posts + stories)",
+            "Video marketing & patient education",
+            "Google & Facebook advertising",
+            "Complete reputation management",
+            "Medical content writing",
+            "Doctor branding & positioning",
+            "Multi-location SEO",
+            "Patient referral system",
+            "Monthly performance analytics"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 55,
+      "name": "Real Estate Marketing",
+      "categoryId": 9,
+      "description": "Comprehensive real estate marketing solutions for property agents, brokers, developers, and builders. Stunning property photography, virtual tours, promotional videos, social media campaigns, lead generation, and multi-platform advertising. Sell properties faster and generate quality leads with professional real estate marketing that showcases properties at their best.",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "Professional property photography (30 images)",
+            "15 social media posts/month",
+            "Google Business optimization",
+            "Basic property listing design",
+            "Lead generation forms",
+            "WhatsApp inquiry automation"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹12,999",
+          "features": [
+            "Premium photography (50 images)",
+            "Virtual property tour (1 property)",
+            "Property walkthrough video",
+            "25 social media posts",
+            "Facebook & Instagram ads setup",
+            "Landing page for property",
+            "Lead management system",
+            "Email marketing campaign"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹19,999",
+          "features": [
+            "Luxury photography & videography",
+            "360-degree virtual tours (2 properties)",
+            "Drone photography & videos",
+            "3D floor plans",
+            "Daily social media content",
+            "Multi-platform advertising (Google, FB, Insta, 99acres)",
+            "Premium property brochure",
+            "Influencer collaborations",
+            "Advanced lead nurturing",
+            "Monthly analytics reports"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 56,
+      "name": "School/College Promotions",
+      "categoryId": 9,
+      "description": "Comprehensive marketing and promotional services for schools, colleges, coaching centers, and educational institutions. Admission campaigns, social media management, parent engagement, campus event coverage, institutional branding, and student recruitment strategies. Increase admissions, build reputation, and establish your institution as a preferred educational choice.",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "Social media management (20 posts/month)",
+            "Admission campaign design",
+            "Educational content creation",
+            "Google Business optimization",
+            "Parent engagement posts",
+            "Basic campus photography",
+            "Event announcements"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "Complete social media strategy",
+            "30 posts + stories/month",
+            "Campus video production (1 video)",
+            "Admission funnel campaign",
+            "Parent-teacher engagement content",
+            "Event coverage & photography",
+            "Email marketing to parents",
+            "Student testimonial videos"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Full digital marketing suite",
+            "Daily social content",
+            "Professional promotional videos (3/month)",
+            "Google & Facebook admission ads",
+            "Virtual campus tours",
+            "Complete event coverage",
+            "Alumni engagement campaigns",
+            "Influencer & media partnerships",
+            "PR & media coverage",
+            "Student recruitment CRM",
+            "Monthly performance analytics"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 57,
+      "name": "Event Marketing",
+      "categoryId": 10,
+      "description": "Complete event marketing and promotion services for conferences, seminars, product launches, concerts, and corporate events. Strategic pre-event buzz building, live event coverage, social media amplification, and post-event engagement to maximize attendance, create FOMO, and extend event impact. Turn your event into a memorable, well-attended success.",
+      "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "Event page creation",
+            "2-week pre-event social promotion",
+            "Event graphics & posters",
+            "Registration form setup",
+            "Email invitation templates",
+            "Basic event photography",
+            "Post-event highlights (5 posts)"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "Complete promotional campaign (4 weeks)",
+            "Multi-channel promotion (social, email, WhatsApp)",
+            "Live event coverage (stories, posts)",
+            "Professional event photography",
+            "Highlight video creation",
+            "Attendee engagement campaigns",
+            "Post-event content series",
+            "Event sponsorship materials"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Comprehensive 6-week campaign",
+            "Paid advertising for registrations",
+            "Influencer & media partnerships",
+            "Live streaming setup",
+            "Complete photo & video coverage",
+            "Real-time social media updates",
+            "Event recap video production",
+            "Attendee testimonials",
+            "Post-event analytics report",
+            "Follow-up nurture campaigns"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 58,
+      "name": "Wedding Promotions",
+      "categoryId": 10,
+      "description": "Specialized marketing services for wedding venues, planners, decorators, caterers, photographers, and all wedding vendors. Stunning portfolio showcases, targeted campaigns to reach engaged couples, social media presence, and lead generation strategies. Fill your wedding calendar with dream clients who love your style and are ready to book.",
+      "image": "https://images.unsplash.com/photo-1519167758481-83f29da8ae39?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹6,999",
+          "features": [
+            "15 social media posts/month",
+            "Professional portfolio creation",
+            "Google Business optimization",
+            "WedMeGood/WeddingWire profile",
+            "Basic lead generation",
+            "Wedding season planning",
+            "Client testimonial posts"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹10,999",
+          "features": [
+            "25 posts + stories/month",
+            "Professional venue/service photography",
+            "Portfolio video creation",
+            "Multi-platform listing optimization",
+            "Targeted couple outreach",
+            "Seasonal offer campaigns",
+            "Wedding trend content",
+            "Review management"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹16,999",
+          "features": [
+            "Daily wedding-focused content",
+            "Premium photography & videography",
+            "3 showcase reels/month",
+            "Paid advertising to engaged couples",
+            "Influencer wedding collaborations",
+            "Complete vendor directory listings",
+            "Bridal blog partnerships",
+            "Email marketing campaigns",
+            "Wedding fair promotion",
+            "Monthly lead generation reports"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 59,
+      "name": "Corporate Event Coverage",
+      "categoryId": 10,
+      "description": "Professional photography and videography coverage for corporate events, conferences, seminars, product launches, and company celebrations. Comprehensive documentation, live social media coverage, highlight videos, and branded content for internal and external communications. Capture your corporate milestones with professional quality that reflects your brand's excellence.",
+      "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "Full-day event photography (6 hours)",
+            "500+ edited photos",
+            "Basic highlight video (2-3 min)",
+            "Social media posts (10 posts)",
+            "Digital photo album",
+            "Same-day highlights",
+            "Basic editing"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹17,999",
+          "features": [
+            "Complete event coverage (8 hours)",
+            "Photography + videography team",
+            "1000+ edited photos",
+            "Professional highlight video (5-7 min)",
+            "Live social media coverage",
+            "Speaker presentations capture",
+            "Branded content creation",
+            "Fast delivery (48 hours)"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹29,999",
+          "features": [
+            "Full-day premium coverage (10+ hours)",
+            "Multi-camera videography",
+            "1500+ photos",
+            "Cinematic highlight film (10-15 min)",
+            "Live streaming setup",
+            "Interviews & testimonials",
+            "Same-day edit delivery",
+            "Drone footage (if applicable)",
+            "Social media content package",
+            "Complete branding integration"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 60,
+      "name": "Exhibition Promotions",
+      "categoryId": 10,
+      "description": "Complete marketing and promotional services for trade show participation, exhibitions, and expos. Pre-show buzz creation, on-site stall coverage, lead generation, live updates, and post-event follow-up campaigns. Maximize your exhibition ROI with strategic promotion that drives booth traffic, generates quality leads, and extends your expo presence beyond the event days.",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹8,999",
+          "features": [
+            "2-week pre-event promotion",
+            "Stall design graphics support",
+            "Professional stall photography",
+            "Social media coverage (15 posts)",
+            "Lead collection system",
+            "Visitor engagement posts",
+            "Post-event thank you campaign"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹15,999",
+          "features": [
+            "4-week pre-show campaign",
+            "Invitation design & distribution",
+            "Complete stall photography & video",
+            "Live social media updates",
+            "Product demo videos",
+            "Lead generation & tracking",
+            "Visitor testimonials",
+            "Post-event content series",
+            "Lead nurture emails"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Comprehensive 6-week campaign",
+            "Paid advertising for booth traffic",
+            "Premium stall coverage (photo + video)",
+            "Live streaming from booth",
+            "Product launch coverage",
+            "Media & influencer outreach",
+            "Professional lead qualification",
+            "Visitor experience videos",
+            "Complete post-event analytics",
+            "Multi-channel follow-up campaigns"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 61,
+      "name": "CRM Setup",
+      "categoryId": 11,
+      "description": "Professional Customer Relationship Management (CRM) system setup and configuration to organize leads, streamline sales processes, track customer interactions, and automate follow-ups. Expert implementation of platforms like Zoho CRM, HubSpot, Salesforce, or Pipedrive with custom workflows, integrations, and team training. Transform scattered customer data into organized, actionable insights.",
+      "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹7,999",
+          "features": [
+            "CRM platform selection & setup",
+            "Basic configuration (up to 3 pipelines)",
+            "Contact & lead management setup",
+            "Basic data migration (up to 500 records)",
+            "Email integration",
+            "User training (2 hours)",
+            "Documentation",
+            "1 month email support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹14,999",
+          "features": [
+            "Advanced CRM configuration",
+            "Custom pipelines & stages",
+            "Workflow automation (5 workflows)",
+            "Data migration (up to 2000 records)",
+            "Email & calendar integration",
+            "Sales reporting dashboards",
+            "Team collaboration setup",
+            "Comprehensive training (4 hours)",
+            "2 months support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹24,999",
+          "features": [
+            "Enterprise CRM implementation",
+            "Complete customization",
+            "Advanced automation (15+ workflows)",
+            "Third-party integrations (payment, marketing tools)",
+            "Unlimited data migration",
+            "Custom fields & modules",
+            "Advanced analytics & reporting",
+            "Mobile app setup",
+            "Team role configuration",
+            "3 months priority support",
+            "Ongoing optimization"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 62,
+      "name": "Chatbot Development",
+      "categoryId": 11,
+      "description": "Custom AI-powered chatbot development for websites, Facebook Messenger, WhatsApp, and messaging platforms. Automate customer support, qualify leads, answer FAQs, schedule appointments, and provide 24/7 assistance. Intelligent conversational AI that improves customer experience, reduces support workload, and captures leads even when you're offline.",
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹9,999",
+          "features": [
+            "Rule-based chatbot",
+            "Up to 20 FAQ responses",
+            "Lead capture forms",
+            "Single platform (website OR messenger)",
+            "Basic conversation flows",
+            "Analytics dashboard",
+            "Admin panel",
+            "1 month support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹17,999",
+          "features": [
+            "AI-powered chatbot",
+            "Natural language processing",
+            "50+ conversation scenarios",
+            "Multi-platform (website + 1 messenger)",
+            "CRM integration",
+            "Appointment booking",
+            "Advanced analytics",
+            "Custom branding",
+            "2 months support & training"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹29,999",
+          "features": [
+            "Advanced AI chatbot with machine learning",
+            "Unlimited conversation flows",
+            "Multi-platform deployment (website + WhatsApp + Facebook + Instagram)",
+            "Voice integration",
+            "Payment gateway integration",
+            "Advanced CRM & tool integrations",
+            "Sentiment analysis",
+            "Human handoff system",
+            "Multi-language support",
+            "3 months priority support & optimization"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 63,
+      "name": "WhatsApp Automation",
+      "categoryId": 11,
+      "description": "WhatsApp Business API setup and complete automation for customer communication, marketing, and support. Automated welcome messages, chatbots, broadcast campaigns, order confirmations, and customer service workflows. Leverage WhatsApp's massive reach with professional automation that engages customers, generates leads, and provides instant support on their favorite messaging platform.",
+      "image": "https://images.unsplash.com/photo-1614680376593-902f74cf0d41?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "WhatsApp Business API setup",
+            "Auto-reply messages",
+            "Quick reply templates",
+            "Broadcast messaging (up to 1000 contacts)",
+            "Basic chatbot flows",
+            "Contact management",
+            "Message templates approval",
+            "1 month support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹11,999",
+          "features": [
+            "Advanced automation workflows",
+            "AI-powered chatbot",
+            "CRM integration",
+            "Unlimited broadcasts",
+            "Catalog integration",
+            "Order & payment notifications",
+            "Analytics dashboard",
+            "Contact segmentation",
+            "Rich media messaging",
+            "2 months support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹19,999",
+          "features": [
+            "Enterprise WhatsApp automation",
+            "Advanced AI chatbot with NLP",
+            "Multi-agent team inbox",
+            "E-commerce integration (order tracking, COD confirmation)",
+            "Payment gateway integration",
+            "Advanced analytics & reporting",
+            "Drip campaign automation",
+            "Customer journey mapping",
+            "API integrations",
+            "Dedicated account manager",
+            "3 months priority support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 64,
+      "name": "Email Automation",
+      "categoryId": 11,
+      "description": "Professional email marketing automation setup and implementation for nurturing leads, customer engagement, and sales conversion. Automated drip campaigns, welcome sequences, abandoned cart recovery, re-engagement workflows, and behavioral triggers. Set up once and let automated emails work 24/7 to convert subscribers into customers with personalized, timely messages.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999",
+          "features": [
+            "Email platform setup (Mailchimp/Zoho)",
+            "3 automation workflows",
+            "5 professional email templates",
+            "Basic list segmentation",
+            "Welcome email sequence",
+            "Contact import (up to 1000)",
+            "Analytics setup",
+            "1 month support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999",
+          "features": [
+            "Advanced automation (10 workflows)",
+            "Custom email template design",
+            "Advanced segmentation & tagging",
+            "Abandoned cart recovery",
+            "Lead nurture sequences",
+            "Behavioral triggers",
+            "A/B testing setup",
+            "CRM integration",
+            "Detailed analytics",
+            "2 months support"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999",
+          "features": [
+            "Unlimited automation workflows",
+            "Complete email marketing suite",
+            "Advanced personalization",
+            "Dynamic content",
+            "Multi-step nurture campaigns",
+            "Product recommendation automation",
+            "Win-back campaigns",
+            "Lead scoring integration",
+            "Advanced A/B testing",
+            "E-commerce integration",
+            "Full analytics & optimization",
+            "3 months priority support"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 65,
+      "name": "Performance Reports",
+      "categoryId": 12,
+      "description": "Comprehensive performance reporting and analytics for all your marketing campaigns, website traffic, social media, and business metrics. Data-driven insights with actionable recommendations, trend analysis, competitive benchmarking, and ROI tracking. Transform complex data into clear, visual reports that help you make informed business decisions and optimize marketing spend.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹3,999/mo",
+          "features": [
+            "Monthly performance reports",
+            "Website traffic analytics (Google Analytics)",
+            "Social media metrics (all platforms)",
+            "Email campaign performance",
+            "Basic KPI tracking",
+            "PDF report delivery",
+            "Key insights & recommendations"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹6,999/mo",
+          "features": [
+            "Bi-weekly reports",
+            "Advanced metrics & KPIs",
+            "ROI analysis by channel",
+            "Conversion tracking",
+            "Custom analytics dashboards",
+            "Competitor benchmarking",
+            "Trend analysis",
+            "Goal tracking",
+            "Strategy recommendations",
+            "Monthly review call"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹11,999/mo",
+          "features": [
+            "Weekly performance reports",
+            "Real-time analytics dashboard",
+            "Complete multi-channel attribution",
+            "Advanced ROI & ROAS analysis",
+            "Customer journey analytics",
+            "Predictive insights",
+            "Custom report builder",
+            "Executive summary reports",
+            "Automated reporting",
+            "Bi-weekly strategy sessions",
+            "Data visualization",
+            "Unlimited ad-hoc reports"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 66,
+      "name": "Ad Insights",
+      "categoryId": 12,
+      "description": "Deep-dive advertising campaign insights and analytics across all paid platforms - Google Ads, Facebook Ads, Instagram Ads, LinkedIn Ads, and more. Detailed performance tracking, ROI analysis, audience insights, creative performance, and optimization recommendations. Know exactly what's working, what's not, and where to invest your ad budget for maximum returns.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹4,999/mo",
+          "features": [
+            "Ad performance tracking (single platform)",
+            "Key metrics (CTR, CPC, conversions)",
+            "Monthly performance reports",
+            "Basic audience insights",
+            "Ad spend analysis",
+            "Top performing ads identification",
+            "Recommendations for improvement"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹8,999/mo",
+          "features": [
+            "Multi-platform analytics (3+ platforms)",
+            "Advanced metrics & attribution",
+            "ROI & ROAS tracking",
+            "Audience segmentation analysis",
+            "Creative performance insights",
+            "Competitor ad analysis",
+            "Bi-weekly optimization reports",
+            "Custom analytics dashboard",
+            "Cost optimization recommendations"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹14,999/mo",
+          "features": [
+            "Enterprise ad analytics (all platforms)",
+            "Complete attribution modeling",
+            "Cross-channel performance analysis",
+            "Advanced audience insights & lookalike analysis",
+            "Creative fatigue detection",
+            "Funnel drop-off analysis",
+            "Predictive budget allocation",
+            "A/B test analysis",
+            "Weekly strategy calls",
+            "Real-time alert system",
+            "Custom reporting automation"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 67,
+      "name": "Competitor Analysis",
+      "categoryId": 12,
+      "description": "Comprehensive competitor analysis and market research to understand your competitive landscape, identify opportunities, and develop winning strategies. Deep analysis of competitor websites, social media, content strategy, SEO tactics, advertising approach, and market positioning. Know your competition better than they know themselves and find gaps to exploit.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹5,999",
+          "features": [
+            "Analysis of 5 competitors",
+            "Website & SEO audit",
+            "Social media presence review",
+            "Content strategy analysis",
+            "Pricing comparison",
+            "Strengths & weaknesses assessment",
+            "Basic recommendations",
+            "PDF report"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹9,999",
+          "features": [
+            "Analysis of 8 competitors",
+            "Comprehensive digital footprint audit",
+            "Keyword gap analysis",
+            "Backlink profile comparison",
+            "Ad strategy review",
+            "Social media engagement metrics",
+            "Market positioning map",
+            "SWOT analysis",
+            "Actionable strategic recommendations"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹16,999",
+          "features": [
+            "Analysis of 15+ competitors",
+            "Complete market landscape study",
+            "Advanced SEO & content gap analysis",
+            "Advertising spend & strategy insights",
+            "Customer sentiment analysis",
+            "Pricing & positioning strategy",
+            "Emerging threats & opportunities",
+            "Competitive advantage roadmap",
+            "Quarterly update reports",
+            "90-minute strategy presentation"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "id": 68,
+      "name": "Growth Strategy Consulting",
+      "categoryId": 12,
+      "description": "Expert business growth strategy consulting to scale your business systematically. Comprehensive market analysis, customer acquisition strategies, revenue optimization, competitive positioning, and data-driven growth roadmap. Work with experienced growth consultants who identify high-impact opportunities, remove bottlenecks, and create actionable plans for sustainable business growth.",
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=400&fit=crop",
+      "packages": [
+        {
+          "name": "Basic",
+          "price": "₹14,999",
+          "features": [
+            "Business & marketing audit",
+            "Growth opportunity analysis",
+            "Customer acquisition strategy",
+            "2-hour strategy session",
+            "3-month growth roadmap",
+            "Prioritized action plan",
+            "KPI framework",
+            "Follow-up email support"
+          ],
+          "popular": false
+        },
+        {
+          "name": "Standard",
+          "price": "₹24,999",
+          "features": [
+            "Comprehensive business audit",
+            "Market & competitor analysis",
+            "Multi-channel growth strategy",
+            "Revenue optimization plan",
+            "Customer journey mapping",
+            "3 strategy sessions",
+            "6-month detailed roadmap",
+            "Monthly check-in calls",
+            "Tool & tech recommendations"
+          ],
+          "popular": true
+        },
+        {
+          "name": "Premium",
+          "price": "₹39,999",
+          "features": [
+            "Enterprise growth consulting",
+            "Complete business transformation plan",
+            "Advanced data analytics & insights",
+            "Custom growth model development",
+            "Team training & workshops",
+            "5 in-depth strategy sessions",
+            "12-month growth roadmap with milestones",
+            "Bi-weekly consulting calls",
+            "Implementation support",
+            "Ongoing optimization guidance",
+            "Dedicated growth consultant"
+          ],
+          "popular": false
+        }
+      ],
+      "isActive": true
+    }
+  ]
+}

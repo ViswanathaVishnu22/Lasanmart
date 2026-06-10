@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+.vite
+
+.env
+.env.local
+.env.*.local
+
+# Firebase service account (never commit)
+server/serviceAccountKey.json
+server/.env
+
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*

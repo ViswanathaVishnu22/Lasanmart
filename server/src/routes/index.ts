@@ -1,0 +1,45 @@
+import { Router } from "express";
+import { healthRouter } from "./health.routes.js";
+import { usersRouter } from "./users.routes.js";
+import { leadsRouter } from "./leads.routes.js";
+import { bookingsRouter } from "./bookings.routes.js";
+
+import { bundlesRouter } from "./bundles.routes.js";
+import { marketingRouter } from "./marketing.routes.js";
+import { projectsRouter } from "./projects.routes.js";
+import { dashboardRouter } from "./dashboard.routes.js";
+import { cartRouter } from "./cart.routes.js";
+import { notificationsRouter } from "./notifications.routes.js";
+import { profilesRouter } from "./profiles.routes.js";
+import { offersRouter } from "./offers.routes.js";
+import { adsRouter } from "./ads.routes.js";
+import { catalogRouter } from "./catalog.routes.js";
+import { authRouter } from "./auth.routes.js";
+import { chatRouter } from "./chat.routes.js";
+import { teamRouter } from "./team.routes.js";
+import { clientsRouter } from "./clients.routes.js";
+import { ordersRouter } from "./orders.routes.js";
+import { reviewsRouter } from "./reviews.routes.js";
+
+export const apiRouter = Router();
+
+apiRouter.use("/health", healthRouter);
+apiRouter.use("/auth", authRouter);
+apiRouter.use("/chat", chatRouter);
+apiRouter.use("/team", teamRouter);
+apiRouter.use("/clients", clientsRouter);
+apiRouter.use("/users", usersRouter);
+apiRouter.use("/profiles", profilesRouter);
+apiRouter.use("/leads", leadsRouter);
+apiRouter.use("/bookings", bookingsRouter);
+apiRouter.use("/orders", ordersRouter);
+apiRouter.use("/reviews", reviewsRouter);
+apiRouter.use("/bundles", bundlesRouter);
+apiRouter.use("/marketing", marketingRouter);
+apiRouter.use("/projects", projectsRouter);
+apiRouter.use("/dashboard", dashboardRouter);
+apiRouter.use("/cart", cartRouter);
+apiRouter.use("/notifications", notificationsRouter);
+apiRouter.use("/offers", offersRouter);
+apiRouter.use("/ads", adsRouter);
+apiRouter.use("/catalog", catalogRouter);

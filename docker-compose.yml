@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: lasanmart-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: lasanmart
+      POSTGRES_PASSWORD: lasanmart
+      POSTGRES_DB: lasanmart
+    volumes:
+      - lasanmart_pg_data:/var/lib/postgresql/data
+
+volumes:
+  lasanmart_pg_data:
