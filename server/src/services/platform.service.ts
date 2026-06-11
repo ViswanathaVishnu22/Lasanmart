@@ -16,6 +16,13 @@ export const getStaffUserIds = async (): Promise<string[]> => {
   return result.rows.map((row) => row.uid);
 };
 
+export const getBusinessOwnerUserIds = async (): Promise<string[]> => {
+  const result = await pool.query<{ uid: string }>(
+    `SELECT uid FROM users WHERE role = 'business_owner'`,
+  );
+  return result.rows.map((row) => row.uid);
+};
+
 export const getBusinessOwnerContext = async (uid: string): Promise<BusinessOwnerContext> => {
   const [user, profile, preferredLocation] = await Promise.all([
     getUserById(uid),

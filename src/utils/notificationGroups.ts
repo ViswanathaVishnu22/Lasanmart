@@ -48,6 +48,7 @@ export const notificationSourceLabel = (
   }
   if (type === "message" || type === "support") return "LaSan Mart Support";
   if (type === "project" || type === "payment" || type === "system") return "LaSan Mart";
+  if (type === "catalog" || type === "offer" || type === "ad") return "LaSan Mart";
   return "Platform";
 };
 

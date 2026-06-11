@@ -1,5 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ApiError } from "../middleware/error.middleware.js";
+import { notifyUser } from "./notification.service.js";
 import { createProjectFromLead } from "./project.service.js";
 
 export type LeadStatus = "new" | "hold" | "converted" | "declined";
@@ -178,6 +179,22 @@ export const convertLead = async (
     `UPDATE leads SET status = 'converted', updated_at = NOW() WHERE id = $1 RETURNING *`,
     [leadId],
   );
+
+  await notifyUser(lead.business_owner_id, {
+    type: "project",
+    title: "Enquiry Converted to Project",
+    body: `Your enquiry for ${lead.service_name}${packageName !== "Standard" ? ` (${packageName})` : ""} has been accepted and is now an active project.`,
+    link: "/business/orders",
+    senderName: "LaSan Mart",
+    relatedEntityId: project.id,
+    relatedEntityType: "project",
+    metadata: {
+      source: "system",
+      serviceName: lead.service_name,
+      packageName,
+      leadId: lead.id,
+    },
+  });
 
   return { lead: toLead(result.rows[0]), projectId: project.id };
 };

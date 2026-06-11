@@ -1,5 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ApiError } from "../middleware/error.middleware.js";
+import { notifyAllBusinessOwners } from "./notification.service.js";
 
 export interface AdRecord {
   id: number;
@@ -77,7 +78,20 @@ export const createAd = async (input: {
      RETURNING *`,
     [input.fileName.trim(), input.imageUrl.trim(), redirectUrl, sortOrder],
   );
-  return toAd(result.rows[0]);
+  const ad = toAd(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "ad",
+    title: "New Promotion",
+    body: "A new ad is live on the home page.",
+    link: "/business",
+    senderName: "LaSan Mart",
+    relatedEntityId: String(ad.id),
+    relatedEntityType: "ad",
+    metadata: { source: "system", action: "created", fileName: ad.fileName },
+  });
+
+  return ad;
 };
 
 export const updateAd = async (
@@ -104,7 +118,20 @@ export const updateAd = async (
     [id, input.fileName.trim(), input.imageUrl.trim(), redirectUrl],
   );
   if (!result.rows[0]) throw new ApiError(404, "Ad not found");
-  return toAd(result.rows[0]);
+  const ad = toAd(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "ad",
+    title: "Promotion Updated",
+    body: "An ad on the home page has been updated.",
+    link: "/business",
+    senderName: "LaSan Mart",
+    relatedEntityId: String(ad.id),
+    relatedEntityType: "ad",
+    metadata: { source: "system", action: "updated", fileName: ad.fileName },
+  });
+
+  return ad;
 };
 
 export const toggleAdStatus = async (id: number): Promise<AdRecord> => {
@@ -117,7 +144,22 @@ export const toggleAdStatus = async (id: number): Promise<AdRecord> => {
     [id],
   );
   if (!result.rows[0]) throw new ApiError(404, "Ad not found");
-  return toAd(result.rows[0]);
+  const ad = toAd(result.rows[0]);
+
+  if (ad.isActive) {
+    await notifyAllBusinessOwners({
+      type: "ad",
+      title: "New Promotion",
+      body: "A new ad is live on the home page.",
+      link: "/business",
+      senderName: "LaSan Mart",
+      relatedEntityId: String(ad.id),
+      relatedEntityType: "ad",
+      metadata: { source: "system", action: "created", fileName: ad.fileName },
+    });
+  }
+
+  return ad;
 };
 
 export const deleteAd = async (id: number): Promise<void> => {

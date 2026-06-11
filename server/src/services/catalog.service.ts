@@ -1,5 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ApiError } from "../middleware/error.middleware.js";
+import { notifyAllBusinessOwners } from "./notification.service.js";
 
 export interface ServicePackage {
   name: string;
@@ -163,7 +164,20 @@ export const createCategory = async (input: {
      RETURNING *`,
     [input.name.trim(), input.icon.trim(), input.color.trim(), sortOrder],
   );
-  return toCategory({ ...result.rows[0], service_count: "0" });
+  const category = toCategory({ ...result.rows[0], service_count: "0" });
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "New Marketing Category",
+    body: `${category.name} is now available to browse.`,
+    link: `/business/category/${category.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(category.id),
+    relatedEntityType: "category",
+    metadata: { source: "system", entityKind: "category", action: "created", name: category.name },
+  });
+
+  return category;
 };
 
 export const updateCategory = async (
@@ -178,7 +192,20 @@ export const updateCategory = async (
     [id, input.name.trim(), input.icon.trim(), input.color.trim()],
   );
   if (!result.rows[0]) throw new ApiError(404, "Category not found");
-  return toCategory(result.rows[0]);
+  const category = toCategory(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "Category Updated",
+    body: `${category.name} has been updated.`,
+    link: `/business/category/${category.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(category.id),
+    relatedEntityType: "category",
+    metadata: { source: "system", entityKind: "category", action: "updated", name: category.name },
+  });
+
+  return category;
 };
 
 export const toggleCategoryStatus = async (id: number): Promise<CategoryRecord> => {
@@ -190,7 +217,22 @@ export const toggleCategoryStatus = async (id: number): Promise<CategoryRecord> 
     [id],
   );
   if (!result.rows[0]) throw new ApiError(404, "Category not found");
-  return toCategory(result.rows[0]);
+  const category = toCategory(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: category.isActive ? "Category Now Available" : "Category Updated",
+    body: category.isActive
+      ? `${category.name} is now available to browse.`
+      : `${category.name} has been updated.`,
+    link: `/business/category/${category.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(category.id),
+    relatedEntityType: "category",
+    metadata: { source: "system", entityKind: "category", action: "updated", name: category.name },
+  });
+
+  return category;
 };
 
 export const deleteCategory = async (id: number): Promise<void> => {
@@ -297,7 +339,26 @@ export const createService = async (input: {
       sortOrder,
     ],
   );
-  return toService(result.rows[0]);
+  const service = toService(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "New Service Available",
+    body: `${service.name} is now available under ${category.name}.`,
+    link: `/business/service/${service.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(service.id),
+    relatedEntityType: "service",
+    metadata: {
+      source: "system",
+      entityKind: "service",
+      action: "created",
+      name: service.name,
+      categoryName: category.name,
+    },
+  });
+
+  return service;
 };
 
 export const updateService = async (
@@ -338,7 +399,26 @@ export const updateService = async (
     ],
   );
   if (!result.rows[0]) throw new ApiError(404, "Service not found");
-  return toService(result.rows[0]);
+  const service = toService(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "Service Updated",
+    body: `${service.name} under ${category.name} has been updated.`,
+    link: `/business/service/${service.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(service.id),
+    relatedEntityType: "service",
+    metadata: {
+      source: "system",
+      entityKind: "service",
+      action: "updated",
+      name: service.name,
+      categoryName: category.name,
+    },
+  });
+
+  return service;
 };
 
 export const toggleServiceStatus = async (id: number): Promise<CatalogServiceRecord> => {
@@ -350,7 +430,29 @@ export const toggleServiceStatus = async (id: number): Promise<CatalogServiceRec
     [id],
   );
   if (!result.rows[0]) throw new ApiError(404, "Service not found");
-  return toService(result.rows[0]);
+  const service = toService(result.rows[0]);
+  const category = await getCategoryById(service.categoryId);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: service.isActive ? "Service Now Available" : "Service Updated",
+    body: service.isActive
+      ? `${service.name} is now available${category ? ` under ${category.name}` : ""}.`
+      : `${service.name} has been updated.`,
+    link: `/business/service/${service.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(service.id),
+    relatedEntityType: "service",
+    metadata: {
+      source: "system",
+      entityKind: "service",
+      action: "updated",
+      name: service.name,
+      categoryName: category?.name,
+    },
+  });
+
+  return service;
 };
 
 export const deleteService = async (id: number): Promise<void> => {

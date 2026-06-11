@@ -1,5 +1,5 @@
 import { pool } from "../db/pool.js";
-import { getStaffUserIds } from "./platform.service.js";
+import { getBusinessOwnerUserIds, getStaffUserIds } from "./platform.service.js";
 
 export type NotificationType =
   | "lead"
@@ -11,7 +11,10 @@ export type NotificationType =
   | "enquiry"
   | "bundle_interest"
   | "cart_enquiry"
-  | "support";
+  | "support"
+  | "catalog"
+  | "offer"
+  | "ad";
 
 export interface NotificationRecord {
   id: string;
@@ -112,6 +115,15 @@ export const notifyStaff = async (input: CreateNotificationInput): Promise<void>
 
 export const notifyUser = async (userId: string, input: CreateNotificationInput): Promise<void> => {
   await insertNotification(userId, input);
+};
+
+export const notifyAllBusinessOwners = async (input: CreateNotificationInput): Promise<void> => {
+  const ownerIds = await getBusinessOwnerUserIds();
+  if (ownerIds.length === 0) {
+    console.warn("[notifications] No business owners in database — broadcast skipped");
+    return;
+  }
+  await Promise.all(ownerIds.map((userId) => insertNotification(userId, input)));
 };
 
 export const listNotificationsForUser = async (userId: string): Promise<NotificationRecord[]> => {

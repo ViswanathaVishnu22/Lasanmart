@@ -1,5 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ApiError } from "../middleware/error.middleware.js";
+import { notifyAllBusinessOwners } from "./notification.service.js";
 
 export interface BundlePlanRecord {
   id: number;
@@ -87,7 +88,20 @@ export const createBundlePlan = async (input: {
       sortOrder,
     ],
   );
-  return toBundlePlan(result.rows[0]);
+  const bundle = toBundlePlan(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "New Bundle Plan",
+    body: `${bundle.name} bundle plan is now available.`,
+    link: `/business/bundle/${bundle.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(bundle.id),
+    relatedEntityType: "bundle",
+    metadata: { source: "system", entityKind: "bundle", action: "created", name: bundle.name },
+  });
+
+  return bundle;
 };
 
 export const updateBundlePlan = async (
@@ -120,7 +134,20 @@ export const updateBundlePlan = async (
     ],
   );
   if (!result.rows[0]) throw new ApiError(404, "Bundle plan not found");
-  return toBundlePlan(result.rows[0]);
+  const bundle = toBundlePlan(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: "Bundle Plan Updated",
+    body: `${bundle.name} bundle plan has been updated.`,
+    link: `/business/bundle/${bundle.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(bundle.id),
+    relatedEntityType: "bundle",
+    metadata: { source: "system", entityKind: "bundle", action: "updated", name: bundle.name },
+  });
+
+  return bundle;
 };
 
 export const toggleBundlePlanStatus = async (id: number): Promise<BundlePlanRecord> => {
@@ -132,7 +159,22 @@ export const toggleBundlePlanStatus = async (id: number): Promise<BundlePlanReco
     [id],
   );
   if (!result.rows[0]) throw new ApiError(404, "Bundle plan not found");
-  return toBundlePlan(result.rows[0]);
+  const bundle = toBundlePlan(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "catalog",
+    title: bundle.isActive ? "Bundle Plan Now Available" : "Bundle Plan Updated",
+    body: bundle.isActive
+      ? `${bundle.name} bundle plan is now available.`
+      : `${bundle.name} bundle plan has been updated.`,
+    link: `/business/bundle/${bundle.id}`,
+    senderName: "LaSan Mart",
+    relatedEntityId: String(bundle.id),
+    relatedEntityType: "bundle",
+    metadata: { source: "system", entityKind: "bundle", action: "updated", name: bundle.name },
+  });
+
+  return bundle;
 };
 
 export const deleteBundlePlan = async (id: number): Promise<void> => {

@@ -18,6 +18,7 @@ const iconForType = (type: string) => {
   }
   if (type === "project") return projectIcon;
   if (type === "message") return leadIcon;
+  if (type === "catalog" || type === "offer" || type === "ad") return defaultIcon;
   return defaultIcon;
 };
 

@@ -1,5 +1,6 @@
 import { pool } from "../db/pool.js";
 import { ApiError } from "../middleware/error.middleware.js";
+import { notifyAllBusinessOwners } from "./notification.service.js";
 
 export interface OfferRecord {
   id: number;
@@ -68,7 +69,20 @@ export const createOffer = async (input: {
      RETURNING *`,
     [input.heading, input.description, input.buttonText, input.backgroundColor, sortOrder],
   );
-  return toOffer(result.rows[0]);
+  const offer = toOffer(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "offer",
+    title: "New Offer",
+    body: `${offer.heading} — check it out on the home page.`,
+    link: "/business",
+    senderName: "LaSan Mart",
+    relatedEntityId: String(offer.id),
+    relatedEntityType: "offer",
+    metadata: { source: "system", action: "created", heading: offer.heading },
+  });
+
+  return offer;
 };
 
 export const updateOffer = async (
@@ -92,7 +106,20 @@ export const updateOffer = async (
     [id, input.heading, input.description, input.buttonText, input.backgroundColor],
   );
   if (!result.rows[0]) throw new ApiError(404, "Offer not found");
-  return toOffer(result.rows[0]);
+  const offer = toOffer(result.rows[0]);
+
+  await notifyAllBusinessOwners({
+    type: "offer",
+    title: "Offer Updated",
+    body: `${offer.heading} has been updated.`,
+    link: "/business",
+    senderName: "LaSan Mart",
+    relatedEntityId: String(offer.id),
+    relatedEntityType: "offer",
+    metadata: { source: "system", action: "updated", heading: offer.heading },
+  });
+
+  return offer;
 };
 
 export const toggleOfferStatus = async (id: number): Promise<OfferRecord> => {
@@ -105,7 +132,22 @@ export const toggleOfferStatus = async (id: number): Promise<OfferRecord> => {
     [id],
   );
   if (!result.rows[0]) throw new ApiError(404, "Offer not found");
-  return toOffer(result.rows[0]);
+  const offer = toOffer(result.rows[0]);
+
+  if (offer.isActive) {
+    await notifyAllBusinessOwners({
+      type: "offer",
+      title: "New Offer",
+      body: `${offer.heading} is now live on the home page.`,
+      link: "/business",
+      senderName: "LaSan Mart",
+      relatedEntityId: String(offer.id),
+      relatedEntityType: "offer",
+      metadata: { source: "system", action: "created", heading: offer.heading },
+    });
+  }
+
+  return offer;
 };
 
 export const deleteOffer = async (id: number): Promise<void> => {
